@@ -1,0 +1,24 @@
+{
+  "name": "@hiro/ffmpeg",
+  "version": "1.0.0",
+  "description": "HIROBOT FFmpeg processing library",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "**/*",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "types": "./index.d.ts"
+}
